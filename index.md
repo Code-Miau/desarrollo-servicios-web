@@ -45,4 +45,6 @@ Antes de la primera actividad se realiza una evaluación diagnóstica práctica,
 
 Las actividades [F1], [F2] y [F3] son las fases del proyecto integrador evolutivo. El curso cierra con el portafolio de evidencias.
 
+Para ir más allá, en [Recursos para profundizar](recursos.md) están los enlaces oficiales — sitio, documentación y repositorio — de cada tecnología del curso.
+
 *Sitio en construcción: las unidades del manual se publicarán aquí conforme se validen las prácticas.*
