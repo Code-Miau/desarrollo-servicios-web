@@ -9,7 +9,7 @@ nav_order: 1
 
 Competencia del curso: *Diseña, desarrolla y despliega servicios para proponer soluciones tecnológicas integrales que respondan a las necesidades de su entorno.*
 
-En este sitio viven los materiales del curso: el manual por unidades y las guías de nivelación. El trabajo diario se organiza en Google Classroom y el código en GitHub.
+En este sitio se alojan los materiales del curso: el manual por unidades y las guías de nivelación. Las actividades practicas y las evidencias PDF's se organiza en Google Classroom y el código con su tag de entrega en GitHub.
 
 ## Diagnóstica y nivelación
 
