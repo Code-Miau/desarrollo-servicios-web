@@ -115,7 +115,14 @@ npm --version     # debe mostrar la versión del gestor de paquetes
 - Verifica: ambos comandos responden con un número de versión, sin mensajes de error. Si alguno dice que el comando no se reconoce, Node no está instalado o no es la versión LTS reciente: se instala con NVM, como indica la Unidad 1 del manual, Parte 1.
 
 **Paso 2. Ejecuta tu primer archivo**
-- Dentro de `practica-n1`, crea el archivo `src/saludo.ts` con este contenido:
+- Dentro de `practica-n1`, abre el editor desde la terminal con este comando, que crea el archivo `src/saludo.ts` si no existe y lo abre en Visual Studio Code:
+
+```bash
+code src/saludo.ts
+```
+
+- Si el comando `code` no se reconoce, abre la carpeta `practica-n1` en Visual Studio Code desde el menú *Archivo → Abrir carpeta* y crea ahí el archivo `src/saludo.ts`.
+- Escribe en el archivo este contenido y guárdalo con `Ctrl + S` (en macOS, `Cmd + S`):
 
 ```ts
 // Primer programa de la nivelación: confirma que Node ejecuta TypeScript
@@ -123,7 +130,7 @@ const nombre: string = 'estudiante de ISC';
 console.log(`Hola, ${nombre}. Node está listo.`);
 ```
 
-- Ejecútalo y verifica la salida:
+- Regresa a la terminal, ejecútalo y verifica la salida:
 
 ```bash
 node src/saludo.ts
