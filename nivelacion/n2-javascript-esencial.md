@@ -1,7 +1,7 @@
 ---
 title: N2. JavaScript esencial
 parent: Diagnóstica y nivelación
-nav_order: 2
+nav_order: 3
 ---
 
 # Guía de nivelación N2. JavaScript esencial

@@ -1,7 +1,7 @@
 ---
 title: N1. Terminal y entorno
 parent: Diagnóstica y nivelación
-nav_order: 1
+nav_order: 2
 ---
 
 # Guías de nivelación — Desarrollo de servicios web

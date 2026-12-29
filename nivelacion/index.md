@@ -6,7 +6,7 @@ has_children: true
 
 # Diagnóstica y nivelación
 
-La evaluación diagnóstica práctica identifica tu nivel inicial en cinco partes: entorno y terminal, JavaScript esencial, asincronía y JSON, Git y GitHub, y conceptos web. No tiene valor en la calificación.
+La [evaluación diagnóstica práctica](diagnostica.md) identifica tu nivel inicial en cinco partes: entorno y terminal, JavaScript esencial, asincronía y JSON, Git y GitHub, y conceptos web. No tiene valor en la calificación.
 
 Si una parte queda **En proceso** o **No logrado**, trabajas la guía de nivelación correspondiente, a tu ritmo, y entregas con el tag indicado en la guía:
 
