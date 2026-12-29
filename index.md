@@ -13,7 +13,7 @@ En este sitio viven los materiales del curso: el manual por unidades y las guía
 
 ## Diagnóstica y nivelación
 
-Antes de la primera actividad se realiza una evaluación diagnóstica práctica, sin valor en la calificación. Según el resultado de cada parte, se trabaja la guía de nivelación correspondiente:
+Antes de la primera actividad se realiza la [evaluación diagnóstica práctica](nivelacion/diagnostica.md), sin valor en la calificación. Según el resultado de cada parte, se trabaja la guía de nivelación correspondiente:
 
 - [N1. Terminal y entorno](nivelacion/n1-terminal-y-entorno.md)
 - [N2. JavaScript esencial](nivelacion/n2-javascript-esencial.md)
