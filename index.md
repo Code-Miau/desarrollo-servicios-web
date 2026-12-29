@@ -9,7 +9,7 @@ nav_order: 1
 
 Competencia del curso: *Diseña, desarrolla y despliega servicios para proponer soluciones tecnológicas integrales que respondan a las necesidades de su entorno.*
 
-En este sitio se alojan los materiales del curso: el manual por unidades y las guías de nivelación. Las actividades practicas y las evidencias PDF's se organiza en Google Classroom y el código con su tag de entrega en GitHub.
+En este sitio viven los materiales del curso: el manual por unidades y las guías de nivelación. El trabajo diario se organiza en Google Classroom y el código en GitHub.
 
 ## Diagnóstica y nivelación
 
@@ -19,6 +19,8 @@ Antes de la primera actividad se realiza una evaluación diagnóstica práctica,
 - [N2. JavaScript esencial](nivelacion/n2-javascript-esencial.md)
 - [N3. Asincronía sin miedo](nivelacion/n3-asincronia-sin-miedo.md)
 - [N4. Git y GitHub paso a paso](nivelacion/n4-git-y-github.md)
+
+Todas las entregas del curso se marcan con un tag de Git. El procedimiento completo, paso a paso, está en [Entregas con tags](entregas-con-tags.md).
 
 ## Temas del curso
 
@@ -45,6 +47,6 @@ Antes de la primera actividad se realiza una evaluación diagnóstica práctica,
 
 Las actividades [F1], [F2] y [F3] son las fases del proyecto integrador evolutivo. El curso cierra con el portafolio de evidencias.
 
-Para ir más allá, en [Recursos adicionales](recursos.md) están los enlaces oficiales — sitio, documentación y repositorio — de cada tecnología del curso.
+Para ir más allá, en [Recursos para profundizar](recursos.md) están los enlaces oficiales — sitio, documentación y repositorio — de cada tecnología del curso.
 
 *Sitio en construcción: las unidades del manual se publicarán aquí conforme se validen las prácticas.*

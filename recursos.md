@@ -1,9 +1,9 @@
 ---
-title: Recursos adicionales
-nav_order: 3
+title: Recursos para profundizar
+nav_order: 4
 ---
 
-# Recursos adicionales
+# Recursos para profundizar
 
 Enlaces oficiales de las tecnologías del curso, para quien desee ir más allá de lo visto en clase. Todos son las fuentes primarias: el sitio oficial, la documentación y el repositorio del proyecto.
 
