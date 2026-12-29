@@ -18,17 +18,17 @@ Esta práctica **no se califica** y no suma puntos a ningún tema. Sirve para sa
 
 ## Requisitos previos
 
-Antes de iniciar la evaluación, verifica que cuentas con lo siguiente. Si te falta algo, avisa a la docente **antes** de la sesión: la diagnóstica mide tu nivel de partida, no tu acceso a herramientas.
+Antes de iniciar la evaluación, verifica que cuentas con lo siguiente. No se da por hecho que ya lo tienes: cada requisito dice qué hacer si te falta. Si algo no se resuelve, avisa a la docente **antes** de la sesión: la diagnóstica mide tu nivel de partida, no tu acceso a herramientas.
 
-- **Cuenta de GitHub** propia, con tu correo institucional o personal, y acceso confirmado (que puedas iniciar sesión).
-- **Computadora** con conexión a internet, en el laboratorio o personal.
-- **Node.js** en su versión LTS y **npm**, instalados. Se verifican con `node --version` y `npm --version`.
-- **Git** instalado y configurado con tu nombre y correo (`git config --global user.name` y `git config --global user.email`).
-- **Editor de código**, de preferencia Visual Studio Code.
-- **Terminal** disponible: la de Visual Studio Code o la de tu sistema operativo.
-- **Acceso a Google Classroom** del curso, donde se registra la entrega.
+- **Cuenta de GitHub propia.** Si no tienes, créala en [github.com/signup](https://github.com/signup) con tu correo institucional y un nombre de usuario identificable, de preferencia tu nombre y apellido (por ejemplo `maria-pech`). Ese usuario queda registrado en la lista del curso, así que no uses apodos. Confirma que puedes iniciar sesión antes de la sesión.
+- **Computadora con conexión a internet**, en el laboratorio o personal. Si trabajarás en el laboratorio, verifica en la sesión anterior que la computadora enciende y tiene red.
+- **Node.js (versión LTS) y npm instalados.** Se verifican en la terminal con `node --version` y `npm --version`. Si no responden, descárgalos de [nodejs.org](https://nodejs.org/es/download) o sigue la guía [N1. Terminal y entorno](n1-terminal-y-entorno.md), que acompaña la instalación paso a paso.
+- **Git instalado y configurado** con tu nombre y correo. Se verifica con `git --version`; si no responde, descárgalo de [git-scm.com](https://git-scm.com/downloads). La configuración inicial es `git config --global user.name "Tu Nombre"` y `git config --global user.email "tu-correo"`, con el mismo correo de tu cuenta de GitHub.
+- **Editor de código.** De preferencia [Visual Studio Code](https://code.visualstudio.com/download), gratuito. Si la computadora ya tiene otro editor, también sirve; lo importante es poder crear y guardar archivos de texto.
+- **Terminal disponible:** la integrada de Visual Studio Code o la de tu sistema operativo.
+- **Acceso a Google Classroom** del curso, donde se registra la entrega. Si no puedes entrar con tu cuenta institucional, avisa a la docente antes de la sesión.
 
-No necesitas saber programar servicios web todavía: eso es lo que el curso enseña. Los requisitos son solo de herramientas y cuentas.
+No necesitas saber programar servicios web todavía: eso es lo que el curso enseña. Los requisitos son solo de herramientas y cuentas, y resolverlos antes evita perder tiempo de la sesión en instalaciones.
 
 ---
 
