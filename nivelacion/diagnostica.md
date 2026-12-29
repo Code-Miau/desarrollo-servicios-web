@@ -10,7 +10,7 @@ nav_order: 1
 
 Esta práctica **no se califica** y no suma puntos a ningún tema. Sirve para saber desde dónde partes: haz cada parte hasta donde llegues, porque lo importante es el intento real, no terminar todo.
 
-**Modalidad:** individual, en clase, en tu repositorio de diagnóstico creado desde la plantilla `dsw-diagnostico` de Code-Miau.
+**Modalidad:** individual, en clase, en tu repositorio de diagnóstico, que creas en tu propia cuenta de GitHub desde la plantilla `dsw-diagnostico` de Code-Miau: abre [este enlace](https://github.com/new?template_name=dsw-diagnostico&template_owner=Code-Miau), nombra tu repositorio `dsw-diagnostico-<grupo>-<tu-apellido>` (por ejemplo `dsw-diagnostico-8a-pech`), déjalo público y créalo. Después clónalo en tu computadora.
 **Duración:** una sesión de 2 horas.
 **Entrega:** con el tag `entrega-diagnostico`, siguiendo el procedimiento de [Entregas con tags](../entregas-con-tags.md).
 
