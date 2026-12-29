@@ -197,7 +197,7 @@ Marca cómo quedó cada parte al terminar la guía:
 
 ### Entrega
 
-En el repositorio de la diagnóstica, crea el tag **`nivelacion-n3`** y avisa en Classroom en la actividad de la diagnóstica que terminaste la guía N3.
+En el repositorio de la diagnóstica, crea el tag **`nivelacion-n3`** y avisa en Classroom en la actividad de la diagnóstica que terminaste la guía N3. Si no recuerdas el procedimiento, está paso a paso en [Entregas con tags](../entregas-con-tags.md).
 
 ---
 

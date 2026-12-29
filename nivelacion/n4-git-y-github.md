@@ -170,4 +170,4 @@ Marca cómo quedó cada parte al terminar la guía:
 
 ### Entrega
 
-En el repositorio de la diagnóstica, crea el tag **`nivelacion-n4`** y avisa en Classroom en la actividad de la diagnóstica que terminaste la guía N4.
+En el repositorio de la diagnóstica, crea el tag **`nivelacion-n4`** y avisa en Classroom en la actividad de la diagnóstica que terminaste la guía N4. Si no recuerdas el procedimiento, está paso a paso en [Entregas con tags](../entregas-con-tags.md).

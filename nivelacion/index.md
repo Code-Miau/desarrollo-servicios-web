@@ -18,4 +18,6 @@ Si una parte queda **En proceso** o **No logrado**, trabajas la guía de nivelac
 | 4. Git y GitHub | [N4. Git y GitHub paso a paso](n4-git-y-github.md) |
 | 5. Conceptos web | Se atiende en la Unidad 1 del manual |
 
+Si nunca has creado un tag de entrega, el procedimiento está explicado paso a paso en [Entregas con tags](../entregas-con-tags.md).
+
 Las guías no tienen valor en la calificación: son el apoyo para que todas y todos arranquen el curso en igualdad de condiciones.
